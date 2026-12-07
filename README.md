@@ -28,7 +28,7 @@ while (bIsRunning)
 }
 ```
 
-이 구조는 이후 [cppPractice](https://github.com/cocainedentist/cppPractice)에서 Engine / World / Actor 클래스로 나눠 다시 만들었습니다.
+이 구조는 이후 [cpp-consoleEngine](https://github.com/cocainedentist/cpp-ConsoleEngine)에서 Engine / World / Actor 클래스로 나눠 다시 만들었습니다.
 
 ## 개발 환경
 
